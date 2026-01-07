@@ -1,0 +1,24 @@
+---
+title: "US Foreign Policy Graduate Seminar"
+description: "POLSC 991 Course Page"
+---
+
+Welcome, this page will serve as the homepage for POLSC 991 US Foreign Policy Graduate Seminar.
+
+## Course Summary
+ 
+This graduate seminar provides a survey review of several core topics pertaining to US foreign policy, including conflict, military intervention, security cooperation, trade, investment, monetary policy, foreign aid, and more. It focuses primarily on understanding the social scientific literature 
+
+## Course Objectives
+
+1. Students should develop a familiarity with the various issue areas that are relevant to understanding US foreign policy. 
+
+2. Students should begin to develop an understanding of how these various topics relate to one another and connect. Although we will often talk about each subject as though it is a discrete topic area, students should always be mindful of the ways in which ideas and concepts apply across multiple weeks.
+
+3. Students should begin to develop expertise in understanding the state of the art when it comes to the empirical social scientific literature on US foreign policy.
+
+4. Students should develop an understanding of the basic descriptive patterns present across time and space when it comes to these different topic areas. For example, what trends do we see in the use of force over time? What trends do we see in alliance relationships over time? In which parts of the world does the United States trade more/less? Investment?
+
+5. Students should develop an understanding of the causal relationships driving the phenomena of interest.
+
+6. Students should develop an understanding of how we assess causal relationships of interest, including building a familiarity with related subjects like research design and statistical research methods relevant to the study of US foreign policy. 
