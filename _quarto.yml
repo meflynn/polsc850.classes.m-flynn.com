@@ -37,10 +37,7 @@ website:
         menu:
           - href: syllabi-archive.qmd
             text: Syllabi Archive
-          - href: lectures.qmd
-            text: Lecture Archive
-          - href: https://www.youtube.com/channel/UC7AzCLAufJAMCKkDL77clzw
-            text: YouTube Channel
+
 format:
   html:
     theme: cosmo
