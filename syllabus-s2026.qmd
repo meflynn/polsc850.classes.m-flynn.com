@@ -10,7 +10,7 @@ csl: bib/apsr-bibliography.csl
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 
-mon <- as.Date("2026-01-01")
+mon <- as.Date("2026-01-19")
 
 advdate <- function(obj, adv){
   tmon <- obj + 7 * (adv - 1)
@@ -40,7 +40,6 @@ discussiondate <- function(obj, adv){
  
 This course focuses on the development of US foreign policy over the course of the twentieth and twenty-first centuries. It will provide a brief background on the history of US foreign policy before 1900, but will focus primarily on the developments and issues occurring from 1900 through the present. The historical content of the course will be supplemented by introducing students to political science literature that can help to identify and explain key events and trends in US foreign policy during this time period. 
 
-## Course Objectives
 
 ## Course Objectives
 
@@ -72,53 +71,86 @@ This course is a graduate seminar. Accordingly, student participation and discus
 
 There are three required books and several required articles (listed below in the course schedule).  You can view the full citation in the reference list at the end of hover your cursor over the citation below for a preview of the full title.
 
-- @Doshi2023
+- @Allenetal2022
 - @McDowell2023
-- @Norris2021
-- @Harp2025
+
+
+
 
 ## Additional Readings
 
-Students should also make an effort to stay informed on current events. Below are a some examples of good sources for keeping up with global events. Please note that some of these publications may be pay-walled, but you should have access through the university library.
+Each week and topic covered in the syllabus will have a section on additional recommended readings for students who wish to dive deeper into a given topic. 
 
-  - [BBC News](www.bbc.com/news)
-  - [Good Authority](https://goodauthority.org/)
-  - [The Monkey Cage (No longer active)](www.washingtonpost.com/news/monkeycage)
-  - [Political Violence @ a Glance](www.politicalviolenceataglance.org)
-  - [Foreign Affairs](www.foreignaffairs.com)
-  - [Foreign Policy Magazine](www.foreignpolicy.com)
-  - [The Conversation](https://theconversation.com/us)
-  - [The Washington Post](www.washingtonpost.com)
-  - [The New York Times](www.nytimes.com)
-  - [The Economist](www.economist.com)
-  - [The Financial Times](www.ft.com)
   
 
 ## Course Requirements
 
-1. _Attendance: 15%_
-
-A major component to being successful in this class is just showing up. Every topic we cover will build upon ideas, lessons, themes, etc., that we covered in previous weeks. To do well you must be present.
-
-Life also happens, and so students will be given three class periods to miss without penalty. After that, students will be given an attendance grade based on the proportion of classes attended relative to the total number of classes.
-
-2. _Collaborative Discussion: 25%_
-
-While the course has a heavy lecture component students will also spend time reflecting on class materials and discussing that material with classmates. We will use a combination of open discussion and small group discussions. Students will be required to submit 2 discussion questions to Canvas prior to the class discussion meeting for a given topic. Students will be graded on a combination of the quality of the questions they submit, but also on the quality of their in-class contributions.
 
 
-3. _Exams: 30%_
+1. _Collaborative Discussion: 30%_
 
-There will be 3 short exams throughout the semester and they will cover material we have already reviewed through readings, lectures, and discussion. All exams are open book and open note assignments and will be completed through Canvas. 
+As a graduate seminar it is imperative that students actively engage in class discussion. Although this version of the class is online, students will still have the opportunity to participate through online discussion forums for each week of the class. 
+
+Weekly discussion posts should be posted to Canvas by 11:59 PM (Midnight) CST on Sunday night of each week **prior to** engaging in any online meetings. 
+
+Discussion posts should be as long as they need to be---they should demonstrate a thoughtful and serious attempt to engage with the readings. Students should also attempt to engage with one another by responding to questions in the discussion board on Canvas. 
+
+Communicating clearly is central to our profession and research in general. Accordingly, please be advised that I will grade not just on the basis of references to substantive content but also the clarity of the writing. 
 
 
-4. _Crisis Simulation: 30%_
+2. _Response Memos: 30%_
 
-During the final week of the semester students will participate in a crisis simulation. The goal of this simulation is to provide students with an opportunity to apply the knowledge that they have acquired throughout the semester to a simulated crisis requiring the attention of US foreign policymakers. 
+Each student will be responsible for submitting three (3) response memos to assigned weekly readings. These memos should be no more than three (3) pages in length, spacing should be 1.5 or double-spaced, margins should be 1 inch, and the document should be written in 11pt or 12pt font. 
 
-Prior to the simulation students will be assigned a particular role for the simulation activity. For example, one student will be the President, another will be the Secretary of State, another will be the Secretary of Defense, etc. Students will be expected to prepare for the simulation by reading background materials and preparing a briefing for the President on their assigned topic. Each student should have a list of questions and proposals for the president to consider. 
+Each memo should consist of three parts:
 
-Students will ultimately be evaluated on their contributions during the simulation meetings, as well as on the basis of a reflection paper that will be due at the conclusion of the simulation.
+- A brief summary/synopsis of the readings for that week that links together the readings’
+common themes.
+- Provide a brief discussion of some reactions and/or criticism you have of the works we read for the week.
+- Identify a new research question stemming from the readings and your critique of the readings.
+Explain how and why this question represents an important extension of the work we are
+reading, and be sure to note the substantive importance of this question.
+
+Students should generally focus on the readings for one individual week, but may make reference to previous readings where appropriate.
+
+To make sure submissions are more evenly distributed throughout the semester students will have three windows in which they may submit memo assignments. The goal is to make sure students are staying on top of their readings and not waiting until the last three weeks of class to submit all of their memos. 
+
+For example, for the first memo students may choose any week of readings to write a memo for up to and including the readings for March 1--March 7. The **latest** a memo for the first window can be submitted is March 1, but students may submit a memo prior to that date as well.  The goal is to make sure memos are submitted **prior** to the discussions for a given week. If students wanted to write a memo in response to the readings for Week 4 on early Cold War foreign policy, they should submit that memo by Sunday, February 8.
+
+Memos will be due **at the latest** by 11:59 PM (midnight) CST on the following Sunday nights. The dates are also posted on Canvas where students will submit their memo documents.
+
+- March 1
+- March 29
+- May 3
+
+
+
+
+4. _Research Design: 40%_
+
+The class will focus heavily on developing students' understanding of the application of social science research methods to the subject of US foreign policy. Accordingly, the culminating experience for the course will consist of a research design project. The goal of the project is to help students understand how to 1) identify a viable research question, 2) collect and review relevant literature addressing the research question, 3) write a theoretical argument linking a predictor and an outcome variable, while also accounting for confounders, and 4) develop a research plan that would allow the student to construct a valid test or assessment of the proposed causal relationship.
+
+This assignment will consist of three parts:
+
+  - Research Question: 10%
+  
+    Students will be required to submit a research question for review and approval. Most any topic is acceptable, provided it pertains to US foreign policy. Students should clearly identify their predictor (e.g. X) variable, and their outcome (e.g. Y) variable. For example, how do US military deployments affect the amount of economic aid a country receives?
+    
+  - Annotated Bibliography: 20%
+  
+    Students will turn in an annotated bibliography consisting of 20 peer reviewed sources. These sources should speak to subject matter on which the student's research question focuses. Each entry should be accompanied by a short paragraph explaining how the reference contributes to your research design.
+    
+    Please note that, in general, law review articles do not count as peer reviewed in the same way as academic research journals. 
+    
+  - Completed Research Design: 20%
+  
+    The final component of this assignment is a completed draft of the research design. This should generally resemble the first half of an academic research article where students 1) provide a brief introduction introducing the topic and/or question of interest, 2) provide a short review of the relevant literature, 3) develop their theoretical argument wherein they explain the connection between their X and Y variables, and 4) provide a description of the necessary data and research methods they would use to evaluate their hypothesis on the relationship between X and Y.
+
+The due dates for each component are as follows:
+
+- Research Question: Due February 15 11:59 PM
+- Annotated Bibliography: Due March 15: 11:59 PM
+- Completed Research Design: Due May 10 11:59 PM
 
 
   
@@ -165,367 +197,148 @@ F: 0–59.99
 
 ## Tentative Course Schedule
 
-```{r course calendar, dpi = 300, warning = FALSE, echo = FALSE, message = FALSE, fig.height=9, fig.width=7, fig.pos="center"}
 
-pacman::p_load(
-  "ggplot2",
-  "showtext"
-)
+## `r advdate(mon, 1)`: Course Introduction
 
-# Add custom fonts
-#sysfonts::font_add_google("Roboto", family = "oswald")
-#showtext::showtext_auto()
-
-# Create base data frame
-dfr <- data.frame(date=seq(as.Date('2025-08-01'), as.Date('2025-12-31'), by = 1))
-dfr$day <- factor(strftime(dfr$date,format="%a"), levels=c("Sun","Mon","Tue","Wed","Thu","Fri","Sat"))
-dfr$week <- factor(strftime(dfr$date,format="%U"))
-dfr$month <- factor(strftime(dfr$date,format="%B"),levels=c("August","September","October", "November", "December"))
-dfr$ddate <- factor(strftime(dfr$date,format="%d"))
+### Assigned Reading
 
 
 
-# Simulation Days
-dfr$comment[dfr$date==as.Date("2025-12-08")] <- "Crisis Simulation"
-dfr$comment[dfr$date==as.Date("2025-12-10")] <- "Crisis Simulation"
-dfr$comment[dfr$date==as.Date("2025-12-12")] <- "Crisis Simulation"
+## `r advdate(mon, 2)`: Understanding Foreign Policy Analysis
 
-# Book Discussion
-dfr$comment[dfr$date==as.Date("2025-10-10")] <- "Norris Discussion"
-dfr$comment[dfr$date==as.Date("2025-10-24")] <- "Harp Discussion"
-dfr$comment[dfr$date==as.Date("2025-11-14")] <- "McDowell Discussion"
-dfr$comment[dfr$date==as.Date("2025-12-05")] <- "Doshi Discussion"
+### Assigned Reading: 
+
+- @Allison1969
+- @Singer1961
+- @Hudson2005
+- @Breuning2013
 
 
-# Thanksgiving
-dfr$comment[dfr$date >= as.Date("2024-11-25") & dfr$date <= as.Date("2024-11-29")] <- "Thanksgiving Break"
-
-dfr$week <- as.numeric(dfr$week) - min(as.numeric(dfr$week) - 1)
-
-
-ggplot(dfr, aes(x = day, y = reorder(week, -week), fill = comment)) +
-  geom_tile(color = "black", size = 0.1) +
-  geom_text(aes(label = ddate), size = 3) +
-  facet_wrap(. ~ month, scales = "free", ncol = 2) +
-  theme_void() +
-  theme(legend.position = "bottom",
-        legend.direction = "vertical",
-        legend.justification = "right",
-        axis.text.x = element_text(size = 10, color = "black"),
-        axis.text.y = element_text(size = 10, color = "white"),
-        strip.text.x = element_text(size = 13, face = "bold", hjust = 0),
-        strip.text = element_text(size = 16, face = "bold", margin = margin(b = 0.2, unit = "cm")),
-        title = element_text(face = "bold"),
-        panel.spacing = unit(1, "cm")) +
-  guides(fill=guide_legend(ncol=2)) +
-  scale_fill_brewer(palette = "Set2", na.translate = FALSE) +
-  labs(x = "Weekday",
-       y = "Week #",
-       fill = "Assignment")
-```
-  
-  
-  
-\clearpage
-
-
-## `r advdate(mon, 1)`: Course Introduction and Historical Background
-
-### Readings and Assignments
-
-- [Why does foreign policy matter?](https://education.cfr.org/learn/video/why-does-us-foreign-policy-matter)
-- [What tools do foreign policymakers have at their disposal?](https://education.cfr.org/learn/learning-journey/tools-foreign-policy/what-tools-do-foreign-policy-makers-have-at-their-disposal)
-- [Declaration of Independence](https://www.archives.gov/founding-docs/declaration-transcript)
-- [Washington's Farewell Address](https://www.presidency.ucsb.edu/documents/farewell-address)
-- [An Address...Celebrating the Declaration of Independence](https://teachingamericanhistory.org/document/speech-on-independence-day/)
-- [Anti-Federalist Papers: Brutus X](https://teachingamericanhistory.org/document/brutus-x/)
+### Additional Selected Readings
 
 
 
-## `r advdate(mon, 2)`: Historical background (cont.)
 
-### Readings and Assignments: 
+## `r advdate(mon, 3)`: Early 20th Century US Foreign Policy
 
-- [The Significance of the Frontier in American History](https://www.usmcu.edu/Portals/218/Turner%20Thesis%2C%20Frederick%20Jackson%20Turner.pdf)
-- [Wilson's 14 Points](https://www.archives.gov/milestone-documents/president-woodrow-wilsons-14-points)
+### Assigned Reading:
 
-
-
-:::{.callout-important}
-# **`r discussiondate(mon, 2)`**
-
-Readings from Historical Background lectures:
-
-- [Declaration of Independence](https://www.archives.gov/founding-docs/declaration-transcript)
-- [Washington's Farewell Address](https://www.presidency.ucsb.edu/documents/farewell-address)
-- [An Address...Celebrating the Declaration of Independence](https://teachingamericanhistory.org/document/speech-on-independence-day/)
-- [Anti-Federalist Papers: Brutus X](https://teachingamericanhistory.org/document/brutus-x/)
-- [The Significance of the Frontier in American History](https://www.usmcu.edu/Portals/218/Turner%20Thesis%2C%20Frederick%20Jackson%20Turner.pdf)
-- [Wilson's 14 Points](https://www.archives.gov/milestone-documents/president-woodrow-wilsons-14-points)
-
-
-:::
-
-
-## `r advdate(mon, 3)`: The Cold War and US Hegemony
-
-### Readings and Assignments:
-
-- @NSC68
-- @Kennan1947
-- [The Truman Doctrine](https://www.archives.gov/milestone-documents/truman-doctrine)
+- @FlynnFordham2016
+- @Fordham2007b
+- @Fordham2019
 
 
 
-## `r advdate(mon, 4)`: The Cold War and Domestic Politics
 
-### Readings and Assignments:
+## `r advdate(mon, 4)`: Early Cold War Era Foreign Policy
 
-- @Dudziak2004
+### Assigned Reading:
+
+- @Fordham2002a
 - @Fordham2007
+- @ClarkFordhamNordstrom2011
 
 
-:::{.callout-important}
-## **`r discussiondate(mon, 4)`**
 
-Readings from Cold War lectures:
+## `r advdate(mon, 5)`: Post-Cold War Foreign Policy
 
-- @NSC68
-- @Kennan1947
-- [The Truman Doctrine](https://www.archives.gov/milestone-documents/truman-doctrine)
-- @Dudziak2004
-- @Fordham2007
+- @KT2007
+- @BusbyMonten2008
+- @Chaudoin2010
+- @Flynn2014
 
-:::
 
 
+## `r advdate(mon, 6)`: Congressional-Executive Relations
 
+- @KrinerShen2014
+- @Lupton2017
+- @Lupton2022
+- @Kreps2019
 
 
 
+## `r advdate(mon, 7)`: Public Opinion
 
-## `r advdate(mon, 5)`: The Presidency and Congress
+- @ChristensonKriner2017
+- @GoldsmithHoriuchi2012
+- @flynnBuildingTrustEffect2019
+- @Allenetal2025
 
-### Readings and Assignments:
 
-- Read @Lupton2017
-- Read @Weissman2017
 
+## `r advdate(mon, 8)`: The Use of Military Force
 
+- @carterDiversionaryCheapTalk2020
+- @Fordham2004
+- @Fordham2008
 
 
 
 
+## `r advdate(mon, 9)`: Spring Break --- No Class
 
-## `r advdate(mon, 6)`: The Policymaking Process
 
-### Readings and Assignments:
 
-- Read @Miller2016
+## `r advdate(mon, 10)`: Alliances
 
-
-
-
-
-
-## `r advdate(mon, 7)`: The Bureaucracy / The State Department
-
-### Readings and Assignments:
-
-- Read @Norris2021
-
-
-
-:::{.callout-important}
-
-## `r discussiondate(mon, 7)`
-
-- @Norris2021
-:::
-
-
-
-
-
-
-## `r advdate(mon, 8)`: The Defense Department and the Military
-
-### Readings and Assignments:
-
-- No readings or discussion
-
-
-
-
-## `r advdate(mon, 9)`: Bureaucracies, State Department, and Department of Defense, Cont.
-
-### Readings and Assignments:
-
-
-
-
-
-## `r advdate(mon, 10)`: The Use of Military Force
-
-
-### Readings and Assignments:
-
-- @@Harp2025
-- [Modern War Institute Podcast: Bunker Busters and B-2s](https://mwi.westpoint.edu/mwi-podcast-bunker-busters-and-b-2s/)
-
-:::{.callout-important}
-
-## `r discussiondate(mon, 10)`
-
-- Read @@Harp2025
-- [Modern War Institute Podcast: Bunker Busters and B-2s](https://mwi.westpoint.edu/mwi-podcast-bunker-busters-and-b-2s/)
-
-:::
-
-Additional selected readings:
-
-- Watch [Restrepo](https://watchdocumentaries.com/restrepo/)
-- Read @sigar2019
-
-
-
-
-
-
-
+- @Beckley2015
+- @Lietal2024
+- @Lake1996
 
 
 
 ## `r advdate(mon, 11)`: Security Cooperation
 
-### Readings and Assignments:
-- [Council on Foreign Relations: U.S. Aid to Israel in Four Charts](https://www.cfr.org/article/us-aid-israel-four-charts)
-- [Council on Foreign Relations: Here’s How Much Aid the United States Has Sent Ukraine ](https://www.cfr.org/article/how-much-us-aid-going-ukraine)
-- [Center for Strategic and International Studies: Can Ukraine Fight Without U.S. Aid? Seven Questions to Ask](https://www.csis.org/analysis/can-ukraine-fight-without-us-aid-seven-questions-ask)
-- [Congressional Research Service: Transfer of Defense Articles: U.S. Sale and Export of U.S.-Made Arms to Foreign Entities](https://www.congress.gov/crs-product/R46337)
-- [The Conversation: Why does the US pay so much for the defense of its allies? 5 questions answered](https://theconversation.com/why-does-the-us-pay-so-much-for-the-defense-of-its-allies-5-questions-answered-127683)
-- [The Conversation: The US military presence in Europe has been declining for 30 years – the current crisis in Ukraine may reverse that trend](https://theconversation.com/the-us-military-presence-in-europe-has-been-declining-for-30-years-the-current-crisis-in-ukraine-may-reverse-that-trend-175595)
+- @Allenetal2022
+- @Atkinson2006
+- @CooleyNexon2013
+- @MartinezMachain2021
 
 
 
 
-:::{.callout-important}
+## `r advdate(mon, 12)`: Trade
 
-## `r discussiondate(mon, 11)` 
-
-- [Council on Foreign Relations: U.S. Aid to Israel in Four Charts](https://www.cfr.org/article/us-aid-israel-four-charts)
-- [Council on Foreign Relations: Here’s How Much Aid the United States Has Sent Ukraine ](https://www.cfr.org/article/how-much-us-aid-going-ukraine)
-- [Center for Strategic and International Studies: Can Ukraine Fight Without U.S. Aid? Seven Questions to Ask](https://www.csis.org/analysis/can-ukraine-fight-without-us-aid-seven-questions-ask)
-- [Congressional Research Service: Transfer of Defense Articles: U.S. Sale and Export of U.S.-Made Arms to Foreign Entities](https://www.congress.gov/crs-product/R46337)
-- [The Conversation: Why does the US pay so much for the defense of its allies? 5 questions answered](https://theconversation.com/why-does-the-us-pay-so-much-for-the-defense-of-its-allies-5-questions-answered-127683)
-- [The Conversation: The US military presence in Europe has been declining for 30 years – the current crisis in Ukraine may reverse that trend](https://theconversation.com/the-us-military-presence-in-europe-has-been-declining-for-30-years-the-current-crisis-in-ukraine-may-reverse-that-trend-175595)
-
-:::
+- @Hiscox1999
+- @KleinbergBarry2015
+- @MilnerTingley2011
 
 
-
-
-
-
-
-## `r advdate(mon, 12)`: Trade, Finance, and Monetary Policy
-
-### Readings and Assignments: 
-
-- [Trade Talks: What happened on Trump's tariff day? ](https://tradetalkspodcast.com/podcast/207-what-happened-on-trumps-tariff-day/)
-- [Paul Musgrave: Oh no, I betrayed America](https://musgrave.substack.com/p/oh-no-i-betrayed-america)
-
-- **Possible Guest Lecture with Sarah Jacobson on US sanctions policy.**
-
-
-
-## `r advdate(mon, 13)`: Trade, Finance, and Monetary Policy (cont.)
-
-### Readings and Assignments: 
+## `r advdate(mon, 13)`: Finance and Monetary Policy
 
 - @McDowell2023
 
 
 
-:::{.callout-important}
 
-## `r discussiondate(mon, 13)`
+## `r advdate(mon, 14)`: Foreign Aid
 
-- @McDowell2023
-- [Paul Musgrave: Oh no, I betrayed America](https://musgrave.substack.com/p/oh-no-i-betrayed-america)
-
-:::
+- @Flynn2020
+- @Gibler2008
+- @milnerPoliticalEconomyUS2010
 
 
 
 
+## `r advdate(mon, 15)`: Human Rights
+
+- @Belletal2017
+- @Blanton2005
+- @CutroneFordham2010
+
+
+## `r advdate(mon, 16)`: Multilateralism and Unilateralism
+
+- @FordhamFlynn2023
+- @Fordham2025
+- @MilnerTingley2013
+- @TodorovMandisodza2004
 
 
 
-
-
-## `r advdate(mon, 14)`: Thanksgiving Break (No Class)
-
-### Readings and Assignments:
-
-1. Get some rest
-2. Enjoy yourselves
-3. Eat good food
-4. Take a good nap
+## `r advdate(mon, 17)`: Finals Week
 
 
 
-
-## `r advdate(mon, 15)`: Human Rights Issues
-
-### Readings and Assignments:
-
-- [Congressional Research Service: Democracy and Human Rights in US Foreign Policy: Evolution, Tools, and Considerations for Congress](https://www.congress.gov/crs-product/R47890)
-- @Power2001
-- [Chicago Council on Global Affairs: Is Gaza's Hunger Crisis Driving the World to Recognize a Palestinian State?](https://globalaffairs.org/commentary-and-analysis/podcasts/gazas-hunger-crisis-driving-world-recognize-palestinian-state)
-
-- [Council on Foreign Relations: The US Immigration Debate](https://www.cfr.org/backgrounder/us-immigration-debate-0)
-<!---
-- [American Bar Association: Human Rights, Civilian Harm, and Arms Sales: A Primer on US Law and Policy](https://civiliansinconflict.org/wp-content/uploads/2022/02/US-Law-and-Arms-Transfers_Final.pdf)
---->
-
-
-
-:::{.callout-important}
-
-## `r discussiondate(mon, 15)`
-
-- [Congressional Research Service: Democracy and Human Rights in US Foreign Policy: Evolution, Tools, and Considerations for Congress](https://www.congress.gov/crs-product/R47890)
-- @Power2001
-- [Chicago Council on Global Affairs: Is Gaza's Hunger Crisis Driving the World to Recognize a Palestinian State?](https://globalaffairs.org/commentary-and-analysis/podcasts/gazas-hunger-crisis-driving-world-recognize-palestinian-state)
-
-- [Council on Foreign Relations: The US Immigration Debate](https://www.cfr.org/backgrounder/us-immigration-debate-0)
-<!---
-- [American Bar Association: Human Rights, Civilian Harm, and Arms Sales: A Primer on US Law and Policy](https://civiliansinconflict.org/wp-content/uploads/2022/02/US-Law-and-Arms-Transfers_Final.pdf)
---->
-:::
-
-
-
- 
-
-
-
-## `r advdate(mon, 16)`: Crisis Simulation
-
-### Monday, December 8, 2025
-
-- Introduce crisis simulation
-- Provide overview of the crisis scenario
-- Students present initial positions to the President
-
-### Wednesday, December 10, 2025
-
-- Review proposals
-- Clarify obstacles, risks, benefits, opportunities, threats, etc.
-- Evaluate positions
-
-### Friday, December 12, 2025
-
-- Narrow the options
-- Provide final recommendations to the president
+\newpage
