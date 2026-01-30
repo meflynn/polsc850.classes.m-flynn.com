@@ -136,7 +136,7 @@ This assignment will consist of three parts:
   
     Students will be required to submit a research question for review and approval. Most any topic is acceptable, provided it pertains to US foreign policy. Students should clearly identify their predictor (e.g. X) variable, and their outcome (e.g. Y) variable. For example, how do US military deployments affect the amount of economic aid a country receives?
     
-  - Annotated Bibliography: 20%
+  - Annotated Bibliography: 10%
   
     Students will turn in an annotated bibliography consisting of 20 peer reviewed sources. These sources should speak to subject matter on which the student's research question focuses. Each entry should be accompanied by a short paragraph explaining how the reference contributes to your research design.
     
@@ -291,6 +291,9 @@ F: 0–59.99
 ## `r advdate(mon, 11)`: Security Cooperation
 
 - @Allenetal2022
+
+### Additional Selected Readings
+
 - @Atkinson2006
 - @CooleyNexon2013
 - @MartinezMachain2021
